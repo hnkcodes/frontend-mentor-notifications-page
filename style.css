@@ -1,0 +1,156 @@
+:root {
+  --red500: hsl(1, 90%, 64%);
+  --blue950: hsl(219, 85%, 26%);
+
+  --white: hsl(0, 100%, 100%);
+  --navy50: hsl(210, 60%, 98%);
+  --blue100: hsl(211, 68%, 94%);
+  --navy100: hsl(205, 33%, 90%);
+  --gray500: hsl(219, 14%, 63%);
+  --gray600: hsl(219, 12%, 42%);
+  --navy950: hsl(224, 21%, 14%);
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--navy100);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.user-name {
+  color: var(--navy950);
+  font-weight: bold;
+}
+
+.link {
+  color: var(--blue950);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.post {
+  font-weight: bold;
+}
+
+.card {
+  background-color: var(--white);
+  border-radius: 0.7rem;
+}
+
+.headline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem 1rem 2rem 1rem;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+}
+
+.title h1 {
+  color: var(--navy950);
+  font-size: 1.5rem;
+  margin: 0;
+  margin-right: 0.8rem;
+}
+
+.unread-number {
+  color: var(--white);
+  background-color: var(--blue950);
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.read-button button {
+  color: var(--blue950);
+  cursor: pointer;
+  background-color: var(--white);
+  border: none;
+  font-size: 1.3rem;
+}
+
+.read-button button:hover {
+  color: var(--red500);
+}
+
+.notification-list {
+  margin-right: 0.8rem;
+  margin-left: 0.8rem;
+  padding: 0;
+}
+
+.notification-list-item {
+  display: flex;
+
+  max-width: 720px;
+  padding: 0.6rem;
+  margin-bottom: 0.6rem;
+  border-radius: 0.6rem;
+}
+
+.notification-body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.notification-main {
+  display: flex;
+  align-items: center;
+}
+
+.picture-you-posted {
+  width: 4rem;
+  height: 4rem;
+}
+
+.unread.unread-mark {
+  background-color: var(--red500);
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  margin-left: 0.6rem;
+}
+
+.avatar {
+  width: 4rem;
+  height: 4rem;
+  margin: 0rem;
+  margin-right: 0.6rem;
+}
+
+.notification-date {
+  margin: 0;
+  color: var(--gray500);
+}
+
+.notification-text {
+  margin: 0;
+  color: var(--gray600);
+}
+
+.unread {
+  background-color: var(--blue100);
+}
+
+.your-private-message {
+  border: solid 0.1rem var(--navy100);
+  border-radius: 0.2rem;
+  margin: 0;
+  padding: 1rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.your-private-message p {
+  margin: 0;
+  color: var(--gray600);
+}

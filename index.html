@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Notifications page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  
+  </head>
+  <body>
+    
+    <main class="card">
+      <!-- headline -->
+      <div class="headline">
+        <div class="title">
+          <h1>Notifications</h1>
+          <div class="unread-number">3</div>
+        </div>
+        <div class="read-button">
+          <button>Mark all as read</button>
+        </div>
+      </div>
+      <ul class="notification-list">
+        <!-- person1 -->
+      <li class="notification-list-item unread">
+        <img
+              src="assets/images/avatar-mark-webber.webp"
+              alt="Mark Webber icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+           <div class="notification-main">
+            <p class="notification-text"><span class="user-name">Mark Webber</span> reacted to your
+                recent post <span class="post">My first tournament today!</span></p>
+            <span class="unread-mark unread"></span>
+          </div>
+          <time class="notification-date">1m ago</time>
+          
+        </div>
+      </li>
+      <!-- person2  -->
+      <li class="notification-list-item unread">
+        <img 
+        src="assets/images/avatar-angela-gray.webp"
+              alt="Angela Gray icon"
+              class="avatar"/>
+        <div class="notification-body">
+           <div class="notification-main">      
+            <p class="notification-text"><span class="user-name">Angela Gray</span> followed you</p>
+            <span class="unread-mark unread"></span>
+          </div>
+          <time class="notification-date">5m ago</time>
+          </div>
+      </li>
+      <!-- person3 -->
+       <li class="notification-list-item unread">
+        <img
+              src="assets/images/avatar-jacob-thompson.webp"
+              alt="Jacob Thompson icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+          <div class="notification-main">       
+            <p class="notification-text"><span class="user-name">Jacob Thompson</span> has joined your
+              group <span class="link">Chess Club</span></p>
+            <span class="unread-mark unread"></span>
+          </div>
+          <time class="notification-date">1day ago</time>        
+      </li>
+      <!-- person4 -->
+      <li class="notification-list-item ">
+        <img
+              src="assets/images/avatar-rizky-hasanuddin.webp"
+              alt="Rizky Hasanuddin icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+          <div class="notification-main">
+        
+            <p class="notification-text"><span class="user-name">Rizky Hasanuddin</span> sent you a private
+              message</p>
+            <span class="unread-mark"></span>
+          </div>
+          <time class="notification-date">5days ago</time>
+          
+          <div class="your-private-message">
+            <p>
+              Hello, thanks for setting up the Chess Club. I've been a member
+              for a few weeks now and I'm already having lots of fun and
+              improving my game.
+            </p>
+          </div>
+        </div>
+      </li>
+      <!-- person5 -->
+      <li class="notification-list-item ">
+        <img
+              src="assets/images/avatar-kimberly-smith.webp"
+              alt="Nathan Peterson icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+          <div class="notification-main">   
+            <p class="notification-text"><span class="user-name">Kimberly Smith</span> commented on your
+              picture</p>
+            <span class="unread-mark"></span>
+          </div>
+          <time class="notification-date">1week ago</time>
+        </div>
+        
+        <div class="posted-picture-wrapper">
+          <img
+          class="picture-you-posted"
+          src="assets/images/image-chess.webp"
+          alt="a woman playing chess"
+          />
+        </div>
+      </li>
+      <!-- person6 -->
+      <li class="notification-list-item ">
+        <img
+              src="assets/images/avatar-nathan-peterson.webp"
+              alt="Nathan Peterson icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+          <div class="notification-main">
+            <p class="notification-text"><span class="user-name">Nathan Peterson</span> reacted to your
+              recent post<span class="post">5 end-game strategies to increase your win rate</span></p>
+            <span class="unread-mark"></span>
+          </div>
+          <time class="notification-date">2weeks ago</time>
+          </div>   
+      </li>
+      <!-- person7 -->
+      <li class="notification-list-item ">
+        <img
+              src="assets/images/avatar-anna-kim.webp"
+              alt="Anna Kim icon"
+              class="avatar"
+            />
+        <div class="notification-body">
+         <div class="notification-main">
+            <p class="notification-text"><span class="user-name">Anna Kim</span> left the group <span class="link">Chess Club</span></p>
+            <span class="unread-mark"></span>
+          </div>
+          <time class="notification-date">2weeks ago</time>
+          </div>
+      </li>
+    </ul>
+    </main>  
+    <script src="index.js"></script>
+  </body>
+</html>
